@@ -1,0 +1,5 @@
+All operations are prfieced with the command sfile
+
+| core operation tag | sub operation tag | valid core inputs | valid sub inputs | description            | example          |
+|--------------------|-------------------|-------------------|------------------|------------------------|------------------|
+|       s            |      null         | real directory 
