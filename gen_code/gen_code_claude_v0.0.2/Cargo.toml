@@ -1,0 +1,16 @@
+[package]
+name = "sfile"
+version = "0.0.1"
+edition = "2021"
+description = "SFilE (Set File Environment) - core prototype: set engine, expression language, basics provider"
+
+[dependencies]
+roaring = { version = "0.10", default-features = false, features = ["std"] }
+
+# Size-first release profile (budget: core binary under 2MB).
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
